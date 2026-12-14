@@ -1,0 +1,10 @@
+{
+  "slug": "whisper-transcribe",
+  "name": "Speech to text with faster-whisper",
+  "category": "video",
+  "summary": "Transcribe a video or audio file locally with faster-whisper and write short-line .srt subtitles. Python, no cloud.",
+  "usedIn": [],
+  "language": "Python",
+  "needs": [],
+  "deployable": false
+}
